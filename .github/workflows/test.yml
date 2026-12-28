@@ -1,0 +1,35 @@
+# Installs each package of this tap as a user does, and runs its test.
+name: test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        system: [ubuntu-latest, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.system }}
+    timeout-minutes: 15
+    env:
+      HOMEBREW_NO_ANALYTICS: 1
+      HOMEBREW_NO_ENV_HINTS: 1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: Homebrew/actions/setup-homebrew@90345081ed2e15d9782d3fb39f7d70ed114791ef # main, 28 December 2026
+      - name: install it, and run its test
+        run: |
+          brew tap | grep -x quantumsequrity/tap || brew tap quantumsequrity/tap "$GITHUB_WORKSPACE"
+          brew install quantumsequrity/tap/qnsqy-cbom
+          brew test quantumsequrity/tap/qnsqy-cbom
+          qnsqy-cbom --version
+      - name: what Homebrew says about the recipe
+        run: |
+          brew style quantumsequrity/tap
+          brew audit --strict --online quantumsequrity/tap/qnsqy-cbom
