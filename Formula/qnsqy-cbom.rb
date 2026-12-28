@@ -3,19 +3,18 @@
 class QnsqyCbom < Formula
   desc "Lists the cryptography in files as a CBOM, offline"
   homepage "https://github.com/quantumsequrity/qnsqy-cbom"
+  url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v0.1.0/qnsqy-cbom-0.1.0-linux-x86_64.tar.gz"
   version "0.1.0"
+  sha256 "07826fda400fb572ba564337503b38306f359fb0d43bfd615825aabbdebd45c1"
   license "Apache-2.0"
 
   depends_on :linux
 
-  on_intel do
-    url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v0.1.0/qnsqy-cbom-0.1.0-linux-x86_64.tar.gz"
-    sha256 "07826fda400fb572ba564337503b38306f359fb0d43bfd615825aabbdebd45c1"
-  end
-
-  on_arm do
-    url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v0.1.0/qnsqy-cbom-0.1.0-linux-aarch64.tar.gz"
-    sha256 "cda4b844ce4dbbdd4fbcf7972fe10b92a8b052c4604f3140c65df36648aa4d78"
+  on_linux do
+    on_arm do
+      url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v0.1.0/qnsqy-cbom-0.1.0-linux-aarch64.tar.gz"
+      sha256 "cda4b844ce4dbbdd4fbcf7972fe10b92a8b052c4604f3140c65df36648aa4d78"
+    end
   end
 
   def install

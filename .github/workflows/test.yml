@@ -29,7 +29,8 @@ jobs:
           brew install quantumsequrity/tap/qnsqy-cbom
           brew test quantumsequrity/tap/qnsqy-cbom
           qnsqy-cbom --version
+      - name: the style of the recipe
+        run: brew style quantumsequrity/tap
       - name: what Homebrew says about the recipe
-        run: |
-          brew style quantumsequrity/tap
-          brew audit --strict --online quantumsequrity/tap/qnsqy-cbom
+        if: always()
+        run: brew audit --strict --online quantumsequrity/tap/qnsqy-cbom
