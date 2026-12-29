@@ -1,6 +1,6 @@
 # Homebrew packages of Quantum Sequrity
 
-For Linux on 64-bit Intel, AMD and ARM.
+For macOS 11 or newer, and for Linux on 64-bit Intel, AMD and ARM.
 
 | Package | What it does |
 |---|---|
@@ -13,6 +13,6 @@ qnsqy-cbom scan .
 
 Homebrew downloads the archive of the [signed release](https://github.com/quantumsequrity/qnsqy-cbom/releases) and compares its SHA-256 with the one in this repository.
 
-There are also packages for apt, dnf and npm, and a container image: [all ways to install it](https://github.com/quantumsequrity/qnsqy-cbom#install).
+The tool also comes through npm, Scoop, apt and dnf, and as a container image: [all ways to install it](https://github.com/quantumsequrity/qnsqy-cbom#install).
 
 Apache-2.0
