@@ -29,7 +29,10 @@ jobs:
           brew install quantumsequrity/tap/qnsqy-cbom
           brew test quantumsequrity/tap/qnsqy-cbom
           qnsqy-cbom --version
+      # The style is the same on every system, and on a Mac with an Intel
+      # processor the programs that check it are built from their source.
       - name: the style of the recipe
+        if: matrix.system == 'ubuntu-latest'
         run: brew style quantumsequrity/tap
       - name: what Homebrew says about the recipe
         if: always()
