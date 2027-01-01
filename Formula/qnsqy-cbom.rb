@@ -7,23 +7,23 @@ class QnsqyCbom < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v1.2.0/qnsqy-cbom-1.2.0-macos-aarch64.tar.gz"
-      sha256 "e009a99428981cd764d7640a06f5535f2b75d301812355cb5c3b9de0a8d427f3"
+      url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v1.2.1/qnsqy-cbom-1.2.1-macos-aarch64.tar.gz"
+      sha256 "026cf8af9a840618d8c4a029e1a273f31343dcb1e2386636db5f83993a08ef50"
     end
     on_intel do
-      url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v1.2.0/qnsqy-cbom-1.2.0-macos-x86_64.tar.gz"
-      sha256 "884304e69c9bd9bd7e2f432033b38416544f01411336e2d13fd1b310ce0ddacb"
+      url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v1.2.1/qnsqy-cbom-1.2.1-macos-x86_64.tar.gz"
+      sha256 "c285d737fce134f5344f8984c7b517825632e4ad8028332ce9743f963752db60"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v1.2.0/qnsqy-cbom-1.2.0-linux-aarch64.tar.gz"
-      sha256 "022b4a124c4fa23f5f8574a6c33b9df8668cce1e98b09b638da9526cf4faca8f"
+      url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v1.2.1/qnsqy-cbom-1.2.1-linux-aarch64.tar.gz"
+      sha256 "64a799cd8759a86a90d356c2726b7ab613879e1e1edf345139e45572a55e390f"
     end
     on_intel do
-      url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v1.2.0/qnsqy-cbom-1.2.0-linux-x86_64.tar.gz"
-      sha256 "307f3950d947d11b5547bb4abc7be6e6a8366344c933adf94c7daf3fb3ee8410"
+      url "https://github.com/quantumsequrity/qnsqy-cbom/releases/download/v1.2.1/qnsqy-cbom-1.2.1-linux-x86_64.tar.gz"
+      sha256 "e7b4997bb8a77fa1ff2a42b660ad99077deec865573ecf4a9b067a36d12705c3"
     end
   end
 
